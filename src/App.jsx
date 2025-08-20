@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Placar from "./components/Placar";
 import Resultado from "./components/Resultado";
-import { connectMQTT } from "./services/mqttServer.js";
+import { connectMQTT } from "./services/mqttService";
 
 function App() {
   const [acertos, setAcertos] = useState(0);
